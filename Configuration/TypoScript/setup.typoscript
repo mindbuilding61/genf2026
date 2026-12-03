@@ -222,6 +222,7 @@ fontSpectral = EXT:genf2026/Resources/Public/Css/spectral.css
 fontMerriweather = EXT:genf2026/Resources/Public/Css/merriweather.css
 fontPtserif = EXT:genf2026/Resources/Public/Css/ptserif.css
 megamenu = EXT:genf2026/Resources/Public/Css/megamenu.css
+visitowlhome = EXT:genf2026/Resources/Public/Css/visitowl-home.css
 }
 
 

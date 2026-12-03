@@ -1,6 +1,32 @@
 Sitepackage for the project "Genf"
 ==============================================================
 
+## Bearbeitbare Visit-OWL-Startseite
+
+Die Startseite verwendet ausschließlich die vorhandenen Genf-Container sowie
+Standard-Inhaltselemente Text & Medien, Bilder und Menü ausgewählter Seiten.
+Die Gestaltung liegt in Resources/Public/Css/visitowl-home.css. Die zugehörigen
+Rahmen stehen unter Erscheinungsbild > Rahmen im Bereich Visit OWL zur Auswahl.
+
+- Auftakt: Zweispalter 50/50 mit Auftakttext und Landschaftsbild.
+- Themen: Einspalter mit Abschnittsüberschrift und verschachteltem Dreispalter.
+- Themenbox: Zweispalter 50/50 mit Abschnittsüberschrift und Themenliste.
+- Orte: Einspalter mit Abschnittsüberschrift und Menü ausgewählter Seiten.
+
+Überschriften werden im normalen Überschrift-Feld gepflegt. Bei Auftakttext und
+Abschnittsüberschrift ist der erste Absatz im Textfeld die kleine Themenzeile,
+der zweite der Einführungstext. Ein weiterer Absatz kann normale Editor-Links
+enthalten. Themenkarten verwenden eine Überschrift, ein Bild und zwei Absätze:
+Beschreibung und verlinkter Aktionstext. Die Themenlinks sind eine Aufzählung
+mit Links. Das Ortsmenü wird über die Seitenauswahl gepflegt.
+
+Die Landschaft und Themenicons liegen als SVG-Vorlagen im Sitepackage; für die
+redaktionelle Nutzung werden Kopien in der Dateiliste referenziert. Bilder,
+Alternativtexte und Bildunterschriften sind reguläre FAL-Referenzen und lassen
+sich über das Backend ersetzen. Keine HTML-Inhaltselemente oder Datenbank-
+Schemaänderungen sind erforderlich. Ohne einen Visit-OWL-Rahmen bleiben
+bestehende Inhaltselemente und Container unverändert.
+
 ## Bildvergrößerung (Lightbox)
 
 Bei TYPO3-Bildern mit aktiviertem **Bei Klick vergrößern** öffnet sich die
