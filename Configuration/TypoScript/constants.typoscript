@@ -5,6 +5,8 @@
 
 styles.content.textmedia.maxW = 1920
 styles.content.textmedia.maxWInText = 800
+styles.content.textmedia.linkWrap.lightboxEnabled = 1
+styles.content.textmedia.linkWrap.lightboxCssClass = genf-lightbox
 
 
 ##############################

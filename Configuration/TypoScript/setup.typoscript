@@ -197,6 +197,7 @@ content100.select.pidInList = {$plugin.genf.vorgaben.footerContentId}
 # CSS
 ########################
 includeCSS {
+lightbox = EXT:genf2026/Resources/Public/Css/lightbox.css
 containers = EXT:genf2026/Resources/Public/Css/containers.css
 
 base = EXT:genf2026/Resources/Public/Css/bootstrap.min.css
@@ -234,6 +235,7 @@ height = EXT:genf2026/Resources/Public/JavaScript/height.js
 }
 
 includeJSFooterlibs {
+lightbox = EXT:genf2026/Resources/Public/JavaScript/lightbox.js
 main = EXT:genf2026/Resources/Public/JavaScript/Dist/javascript.js
 aos = EXT:genf2026/Resources/Public/JavaScript/Dist/aos.js
 megamenu = EXT:genf2026/Resources/Public/JavaScript/megamenu.js
