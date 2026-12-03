@@ -95,6 +95,22 @@
 }
 
 @media (min-width: 992px) {
+    .navbar--megamenu .mega-menu-bar,
+    .navbar--megamenu .navbar-collapse,
+    .navbar--megamenu .mega-menu-nav {
+        align-items: stretch;
+    }
+
+    .navbar--megamenu .mega-menu-nav > .nav-item {
+        display: flex;
+        align-items: stretch;
+    }
+
+    .navbar--megamenu .mega-menu-nav > .nav-item > .nav-link {
+        display: flex;
+        align-items: center;
+    }
+
     .navbar--megamenu .nav-item.mega:hover > .mega-menu,
     .navbar--megamenu .nav-item.mega:focus-within > .mega-menu,
     .navbar--megamenu .nav-item.mega.is-open > .mega-menu {
