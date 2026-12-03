@@ -82,7 +82,7 @@ plugin.genf {
         # cat=plugin.genf: vorgaben/110/110; type=text; label= ID der Suchseite: Hier bitte die SeitenID der Seite mit der Ke_search eintragen
         searchId = 118
 
-        # cat=plugin.genf: vorgaben/110/132; type=text; label= Favicon der Seite: Favicon der Seite
+        # cat=plugin.genf: vorgaben/110/132; type=text; label= Favicon-Pfad: Pfad inklusive Dateiname, z. B. fileadmin/icons/favicon.ico oder EXT:genf2026/Resources/Public/Icons/favicon.ico
         favicon = EXT:genf2026/Resources/Public/Icons/favicon.ico
 
         # cat=plugin.genf: vorgaben/110/140; type=color; label= Farbe des Burgermenues: Farbe des Burgermenues
