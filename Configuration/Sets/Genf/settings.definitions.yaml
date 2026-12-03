@@ -400,7 +400,8 @@ settings:
     type: color
     category: genf.vorgaben
   plugin.genf.vorgaben.favicon:
-    label: 'Favicon'
+    label: 'Favicon-Pfad'
+    description: 'Pfad inklusive Dateiname, z. B. fileadmin/icons/favicon.ico oder EXT:genf2026/Resources/Public/Icons/favicon.ico. Keine Server-Dateisystempfade verwenden.'
     default: 'EXT:genf2026/Resources/Public/Icons/favicon.ico'
     type: string
     category: genf.vorgaben

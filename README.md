@@ -1,6 +1,19 @@
 Sitepackage for the project "Genf"
 ==============================================================
 
+## Favicon
+
+Unter den Website-Einstellungen des Genf-Sets in **Grundwerte > Favicon-Pfad**
+wird der Pfad inklusive Dateiname eingetragen, beispielsweise
+`fileadmin/icons/favicon.ico`. Die Datei zuvor über die Dateiliste hochladen.
+Der bisherige Standard `EXT:genf2026/Resources/Public/Icons/favicon.ico` bleibt
+erhalten. Klassische Installationen verwenden dieselbe Einstellung
+`plugin.genf.vorgaben.favicon` im Konstanten-Editor.
+
+Die Einstellung wird direkt für `page.shortcutIcon` verwendet. Nach einer
+Änderung den TYPO3-Cache leeren; Browser speichern Favicons gegebenenfalls
+zusätzlich zwischen.
+
 ## Bearbeitbare Visit-OWL-Startseite
 
 Die Startseite verwendet ausschließlich die vorhandenen Genf-Container sowie
