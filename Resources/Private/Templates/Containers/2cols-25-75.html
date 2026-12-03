@@ -1,0 +1,18 @@
+<html xmlns:f="http://typo3.org/ns/TYPO3/CMS/Fluid/ViewHelpers" data-namespace-typo3-fluid="true">
+<f:layout name="Default" />
+<f:section name="Main">
+    <div class="genf-container genf-container--2cols-25-75">
+        <div class="genf-container__column">
+            <f:for each="{children_210}" as="record">
+                <f:format.raw>{record.renderedContent}</f:format.raw>
+            </f:for>
+        </div>
+        <div class="genf-container__column">
+            <f:for each="{children_211}" as="record">
+                <f:format.raw>{record.renderedContent}</f:format.raw>
+            </f:for>
+        </div>
+    </div>
+</f:section>
+</html>
+

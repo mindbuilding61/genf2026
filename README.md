@@ -1,4 +1,74 @@
 Sitepackage for the project "Genf"
 ==============================================================
 
-Add some explanation here.
+## Responsive Container
+
+Im Inhaltselement-Assistenten stehen unter **Genf – Responsive Container**
+acht zusätzliche Layouts zur Verfügung:
+
+- `genf-1col`: Einspalter
+- `genf-2cols-50-50`: Zweispalter 50/50
+- `genf-2cols-33-67`: Zweispalter 1/3 und 2/3
+- `genf-2cols-67-33`: Zweispalter 2/3 und 1/3
+- `genf-2cols-25-75`: Zweispalter 1/4 und 3/4
+- `genf-2cols-75-25`: Zweispalter 3/4 und 1/4
+- `genf-3cols`: drei gleiche Spalten
+- `genf-4cols`: vier gleiche Spalten
+
+Unter 768 px stehen alle Spalten in redaktioneller Reihenfolge untereinander.
+Ab 768 px gelten die angegebenen Verhältnisse. Der Abstand beträgt 1,5 rem.
+Die eigene CSS-Datei verwendet CSS Grid und beeinflusst den bisherigen
+Bootstrap-Zweispalter nicht.
+
+Die neuen Container verwenden colPos 210–213 innerhalb ihres jeweiligen
+Elterncontainers. Diese Werte dürfen zwischen Containertypen wiederverwendet
+werden; b13/container ordnet die Kinder zusätzlich über tx_container_parent zu.
+Es gibt keine Einschränkung auf bestimmte Inhaltstypen.
+
+Der bestehende `b13-2cols-with-header-container`, sein Fluid-Template,
+seine TypoScript-Konfiguration und colPos 200–202 bleiben unverändert.
+Bestehende Elemente werden nicht umgewandelt; es ist keine Datenmigration nötig.
+Das statische TypoScript bzw. das Genf-Site-Set muss eingebunden sein.
+
+### Kompatibilität und Prüfung
+
+Composer unterstützt weiterhin TYPO3 ^13.4 / ^14.3 und b13/container ^3.2 / ^4.0.
+Verwendet werden die gemeinsamen APIs ContainerConfiguration, setGroup, setIcon
+und ContainerProcessor. Die eigene Assistenten-Gruppe wird über die TCA-API
+addTcaSelectItemGroup registriert; b13 registriert die Icons.
+
+Lokal geprüft mit PHP 8.4:
+
+- TYPO3 13.4.40 + b13/container 3.2.0: alle neun TCA-Registrierungen,
+  unveränderte Bestandsregistrierung, acht Fluid-Templates mit gerenderten
+  Kindinhalten, Spaltenzuordnung und gültige SVG-Dateien.
+- TYPO3 14.3.12 + b13/container 4.1.3: dieselben Prüfungen.
+- Chrome: alle acht Layouts bei 375, 767, 768, 1024 und 1440 px;
+  Stapelung und Spaltenverhältnisse über gemessene Elementpositionen geprüft.
+- Composer-Validierung, PHP-Syntax und git diff --check.
+
+Die Fluid-Prüfung verwendet ein minimales Testlayout für die Main-Section.
+Ein vollständiger TYPO3-Backend-/Frontend-Test mit Datenbank, Sprachvarianten
+und Workspaces steht noch aus. Es wurden keine Live-Dateien verändert.
+
+Quellcode-Referenzen:
+[b13 3.2](https://github.com/b13/container/tree/3.2.0),
+[b13 4.1](https://github.com/b13/container/tree/4.1.3).
+
+### Webgo visitowl nach Freigabe und Merge in main
+
+Die Installation verwendet bereits dev-main. Erst nach dem Merge ausführen:
+
+```bash
+cd "$HOME/www/visitowl"
+/opt/alt/php84/usr/bin/php "$HOME/bin/composer.phar" update mindbuilding/genf2026 --dry-run
+/opt/alt/php84/usr/bin/php "$HOME/bin/composer.phar" update mindbuilding/genf2026
+/opt/alt/php84/usr/bin/php vendor/bin/typo3 extension:setup
+/opt/alt/php84/usr/bin/php vendor/bin/typo3 cache:flush
+/opt/alt/php84/usr/bin/php "$HOME/bin/composer.phar" show mindbuilding/genf2026
+```
+
+Die neue Source-Referenz muss vom bisherigen Commit
+`6654d27999a8bd27d530c9f8ade300f4641b6150` abweichen und dem freigegebenen
+Stand entsprechen. Kein pauschales Composer-Update und keine manuellen
+Änderungen unter vendor erforderlich.

@@ -1,0 +1,45 @@
+.genf-container {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1.5rem;
+}
+
+.genf-container > .genf-container__column {
+    min-width: 0;
+}
+
+@media (min-width: 768px) {
+    .genf-container--1col {
+        grid-template-columns: minmax(0, 12fr);
+    }
+
+    .genf-container--2cols-50-50 {
+        grid-template-columns: minmax(0, 6fr) minmax(0, 6fr);
+    }
+
+    .genf-container--2cols-33-67 {
+        grid-template-columns: minmax(0, 4fr) minmax(0, 8fr);
+    }
+
+    .genf-container--2cols-67-33 {
+        grid-template-columns: minmax(0, 8fr) minmax(0, 4fr);
+    }
+
+    .genf-container--2cols-25-75 {
+        grid-template-columns: minmax(0, 3fr) minmax(0, 9fr);
+    }
+
+    .genf-container--2cols-75-25 {
+        grid-template-columns: minmax(0, 9fr) minmax(0, 3fr);
+    }
+
+    .genf-container--3cols {
+        grid-template-columns: minmax(0, 4fr) minmax(0, 4fr) minmax(0, 4fr);
+    }
+
+    .genf-container--4cols {
+        grid-template-columns: minmax(0, 3fr) minmax(0, 3fr) minmax(0, 3fr) minmax(0, 3fr);
+    }
+
+}
+

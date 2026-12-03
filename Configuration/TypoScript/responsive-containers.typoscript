@@ -1,0 +1,155 @@
+tt_content.genf-1col < lib.contentElement
+tt_content.genf-1col {
+    templateName = 1col
+    templateRootPaths.210 = EXT:genf2026/Resources/Private/Templates/Containers/
+    dataProcessing {
+        210 = B13\Container\DataProcessing\ContainerProcessor
+        210 {
+            colPos = 210
+            as = children_210
+        }
+    }
+}
+
+tt_content.genf-2cols-50-50 < lib.contentElement
+tt_content.genf-2cols-50-50 {
+    templateName = 2cols-50-50
+    templateRootPaths.210 = EXT:genf2026/Resources/Private/Templates/Containers/
+    dataProcessing {
+        210 = B13\Container\DataProcessing\ContainerProcessor
+        210 {
+            colPos = 210
+            as = children_210
+        }
+        211 = B13\Container\DataProcessing\ContainerProcessor
+        211 {
+            colPos = 211
+            as = children_211
+        }
+    }
+}
+
+tt_content.genf-2cols-33-67 < lib.contentElement
+tt_content.genf-2cols-33-67 {
+    templateName = 2cols-33-67
+    templateRootPaths.210 = EXT:genf2026/Resources/Private/Templates/Containers/
+    dataProcessing {
+        210 = B13\Container\DataProcessing\ContainerProcessor
+        210 {
+            colPos = 210
+            as = children_210
+        }
+        211 = B13\Container\DataProcessing\ContainerProcessor
+        211 {
+            colPos = 211
+            as = children_211
+        }
+    }
+}
+
+tt_content.genf-2cols-67-33 < lib.contentElement
+tt_content.genf-2cols-67-33 {
+    templateName = 2cols-67-33
+    templateRootPaths.210 = EXT:genf2026/Resources/Private/Templates/Containers/
+    dataProcessing {
+        210 = B13\Container\DataProcessing\ContainerProcessor
+        210 {
+            colPos = 210
+            as = children_210
+        }
+        211 = B13\Container\DataProcessing\ContainerProcessor
+        211 {
+            colPos = 211
+            as = children_211
+        }
+    }
+}
+
+tt_content.genf-2cols-25-75 < lib.contentElement
+tt_content.genf-2cols-25-75 {
+    templateName = 2cols-25-75
+    templateRootPaths.210 = EXT:genf2026/Resources/Private/Templates/Containers/
+    dataProcessing {
+        210 = B13\Container\DataProcessing\ContainerProcessor
+        210 {
+            colPos = 210
+            as = children_210
+        }
+        211 = B13\Container\DataProcessing\ContainerProcessor
+        211 {
+            colPos = 211
+            as = children_211
+        }
+    }
+}
+
+tt_content.genf-2cols-75-25 < lib.contentElement
+tt_content.genf-2cols-75-25 {
+    templateName = 2cols-75-25
+    templateRootPaths.210 = EXT:genf2026/Resources/Private/Templates/Containers/
+    dataProcessing {
+        210 = B13\Container\DataProcessing\ContainerProcessor
+        210 {
+            colPos = 210
+            as = children_210
+        }
+        211 = B13\Container\DataProcessing\ContainerProcessor
+        211 {
+            colPos = 211
+            as = children_211
+        }
+    }
+}
+
+tt_content.genf-3cols < lib.contentElement
+tt_content.genf-3cols {
+    templateName = 3cols
+    templateRootPaths.210 = EXT:genf2026/Resources/Private/Templates/Containers/
+    dataProcessing {
+        210 = B13\Container\DataProcessing\ContainerProcessor
+        210 {
+            colPos = 210
+            as = children_210
+        }
+        211 = B13\Container\DataProcessing\ContainerProcessor
+        211 {
+            colPos = 211
+            as = children_211
+        }
+        212 = B13\Container\DataProcessing\ContainerProcessor
+        212 {
+            colPos = 212
+            as = children_212
+        }
+    }
+}
+
+tt_content.genf-4cols < lib.contentElement
+tt_content.genf-4cols {
+    templateName = 4cols
+    templateRootPaths.210 = EXT:genf2026/Resources/Private/Templates/Containers/
+    dataProcessing {
+        210 = B13\Container\DataProcessing\ContainerProcessor
+        210 {
+            colPos = 210
+            as = children_210
+        }
+        211 = B13\Container\DataProcessing\ContainerProcessor
+        211 {
+            colPos = 211
+            as = children_211
+        }
+        212 = B13\Container\DataProcessing\ContainerProcessor
+        212 {
+            colPos = 212
+            as = children_212
+        }
+        213 = B13\Container\DataProcessing\ContainerProcessor
+        213 {
+            colPos = 213
+            as = children_213
+        }
+    }
+}
+
+
