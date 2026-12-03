@@ -19,7 +19,7 @@ body:has(.frame-owl-hero) .rootline {
     box-sizing: border-box;
 }
 
-:is(.frame-owl-hero, .frame-owl-discover, .frame-owl-shortcuts, .frame-owl-places) :is(.frame, h1, h2, h3, p, ul, figure) {
+:is(.frame-owl-hero, .frame-owl-discover, .frame-owl-shortcuts, .frame-owl-places) :where(.frame, h1, h2, h3, p, ul, figure) {
     margin: 0;
     color: inherit;
 }
