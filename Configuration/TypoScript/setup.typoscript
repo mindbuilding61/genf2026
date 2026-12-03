@@ -3,6 +3,7 @@
 ######################
 @import 'EXT:fluid_styled_content/Configuration/TypoScript/setup.typoscript'
 @import 'EXT:genf2026/Configuration/TypoScript/container.typoscript'
+@import 'EXT:genf2026/Configuration/TypoScript/responsive-containers.typoscript'
 
 
 ################
@@ -196,6 +197,7 @@ content100.select.pidInList = {$plugin.genf.vorgaben.footerContentId}
 # CSS
 ########################
 includeCSS {
+containers = EXT:genf2026/Resources/Public/Css/containers.css
 
 base = EXT:genf2026/Resources/Public/Css/bootstrap.min.css
 menu = EXT:genf2026/Resources/Public/Css/jquery.smartmenus.bootstrap-4.css
