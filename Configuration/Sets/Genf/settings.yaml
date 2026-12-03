@@ -1,3 +1,9 @@
+styles:
+  content:
+    textmedia:
+      linkWrap:
+        lightboxEnabled: true
+        lightboxCssClass: genf-lightbox
 plugin:
   genf:
     accordion:

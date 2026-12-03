@@ -1,6 +1,40 @@
 Sitepackage for the project "Genf"
 ==============================================================
 
+## Bildvergrößerung (Lightbox)
+
+Bei TYPO3-Bildern mit aktiviertem **Bei Klick vergrößern** öffnet sich die
+Vergrößerung über der aktuellen Seite. Ein weicher Übergang und ein dunkler
+Hintergrund ersetzen das bisherige Popup-Fenster.
+
+- Schließen mit ×, Escape oder Klick auf den Hintergrund.
+- Pfeile und Pfeiltasten wechseln zwischen Bildern desselben Inhaltselements.
+- Tab bleibt im Dialog; nach dem Schließen kehrt der Fokus zum Bildlink zurück.
+- Bildunterschrift bzw. Alternativtext wird als Beschreibung angezeigt.
+- Die Systemeinstellung für reduzierte Bewegung wird berücksichtigt.
+- Deutsch und Englisch werden anhand der Seitensprache unterstützt.
+
+Die Umsetzung verwendet das native HTML-dialog-Element, eigene CSS-/JS-Dateien
+und keine externe Bibliothek oder CDN. Direkte Bildlinks bleiben ohne JavaScript
+erreichbar. Explizite Bild-Verlinkungen haben weiterhin Vorrang; nur Links mit
+der Klasse genf-lightbox werden übernommen. Individuelle Mask-/Fluid-Templates
+müssen die TYPO3-Vergrößerung bzw. entsprechend markierte Bildlinks ausgeben.
+
+Aktivierung ist sowohl für klassisches TypoScript als auch das Genf-Site-Set
+vorkonfiguriert. Bestehende projektspezifische Overrides der Einstellungen
+styles.content.textmedia.linkWrap.lightboxEnabled / lightboxCssClass müssen
+gegebenenfalls angepasst werden. Eine andere Lightbox sollte nicht gleichzeitig
+dieselben Bildlinks übernehmen.
+
+Geprüft: TYPO3-13.4.40- und TYPO3-14.3.12-TypoScript für direkte Bildlinks,
+deaktivierte Popups und Gruppierung; Site-Set-YAML und klassische Konstanten.
+Chrome-Bedienungstest: Galerie, Escape, Hintergrund, Tastaturfokus,
+Ladefehler, Smartphone-Breite und reduzierte Bewegung. JavaScript-Syntax,
+Composer und Diff-Prüfung bestanden. Vollständiger Test mit einer TYPO3-Seite
+und echten FAL-Bilddatensätzen sowie Safari/Firefox steht noch aus.
+
+Referenz: [TYPO3 imageLinkWrap](https://docs.typo3.org/m/typo3/reference-typoscript/13.4/en-us/Functions/Imagelinkwrap.html).
+
 ## Responsive Container
 
 Im Inhaltselement-Assistenten stehen unter **Genf – Responsive Container**
