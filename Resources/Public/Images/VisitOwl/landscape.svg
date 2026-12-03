@@ -1,0 +1,27 @@
+<svg viewBox="0 0 540 500" role="img" aria-labelledby="owl-landscape-title" xmlns="http://www.w3.org/2000/svg">
+                <title id="owl-landscape-title">Stilisierte Landschaft mit Hügeln, Wald und einem gewundenen Wanderweg</title>
+                <rect width="540" height="500" fill="#e1e9dd"/>
+                <circle cx="391" cy="106" r="44" fill="#dba16d"/>
+                <path d="M0 235Q95 120 208 212T540 173V500H0Z" fill="#b9c9ad"/>
+                <path d="M0 278Q130 204 254 276T540 224V500H0Z" fill="#839f7a"/>
+                <path d="M0 365Q152 247 334 340T540 294V500H0Z" fill="#4a7156"/>
+                <path d="M0 436Q135 341 289 413T540 370V500H0Z" fill="#294e3d"/>
+                <path d="M254 275C365 304 170 345 239 380S439 422 321 500" stroke="#e9ddba" stroke-width="23" fill="none"/>
+                <g fill="#315440">
+                    <path d="M53 293L85 220L117 293ZM64 267L85 211L106 267Z"/>
+                    <rect x="81" y="283" width="8" height="35"/>
+                    <path d="M108 311L141 232L174 311ZM119 281L141 219L163 281Z"/>
+                    <rect x="137" y="304" width="8" height="35"/>
+                </g>
+                <g fill="#203f31">
+                    <path d="M420 373L457 279L494 373ZM433 337L457 268L481 337Z"/>
+                    <rect x="453" y="361" width="9" height="47"/>
+                </g>
+                <g stroke="#f7f6f0" stroke-width="3" fill="none" stroke-linecap="round">
+                    <path d="M168 125q8-10 16 0q8-10 16 0M223 91q6-8 12 0q6-8 12 0"/>
+                </g>
+                <g fill="#e6c594">
+                    <circle cx="209" cy="359" r="5"/>
+                    <path d="M206 365h7l5 22h-16Z"/>
+                </g>
+            </svg>
