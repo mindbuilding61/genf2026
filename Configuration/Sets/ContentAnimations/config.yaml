@@ -1,0 +1,5 @@
+name: mindbuilding/genf2026-content-animations
+label: "Genf mit Content Animations"
+dependencies:
+  - mindbuilding/genf2026
+  - baschte/content-animations-fluid-styles-content
