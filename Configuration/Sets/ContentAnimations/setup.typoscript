@@ -2,6 +2,11 @@
 page.includeCSS.aos >
 page.includeJSFooterlibs.aos >
 
+# Genf imports FSC again. Apply the animation configuration after that reset,
+# regardless of the relative ordering of the two sibling dependency sets.
+@import 'EXT:content_animations/Configuration/TypoScript/setup.typoscript'
+@import 'EXT:content_animations/Configuration/Sets/FluidStyledContent/setup.typoscript'
+
 # Container definitions copy lib.contentElement. Refresh them after the
 # animation set has supplied its Fluid layout and animation data processor.
 @import 'EXT:genf2026/Configuration/TypoScript/container.typoscript'
