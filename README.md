@@ -1,6 +1,14 @@
 Sitepackage for the project "Genf"
 ==============================================================
 
+## Eulen im Megamenü
+
+Die bisherigen grünen Punkte vor den Untermenü-Überschriften werden durch
+kleine grüne Eulen ersetzt. Das vereinfachte SVG bleibt bei 18 px erkennbar.
+Es wird lokal als dekorativer CSS-Hintergrund geladen; die vorhandene
+Ausblendung für Screenreader bleibt erhalten. Das Symbol wird auch im
+mobilen Menü angezeigt. Die Datei liegt unter Resources/Public/Icons/menu-owl.svg.
+
 ## Favicon
 
 Unter den Website-Einstellungen des Genf-Sets in **Grundwerte > Favicon-Pfad**
