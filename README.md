@@ -1,6 +1,23 @@
 Sitepackage for the project "Genf"
 ==============================================================
 
+## Content Animations statt Hover-Bewegungen
+
+Die alten Bild-Zooms für c12–c14 in customstyles.css und das Anheben der
+Visit-OWL-Themenkarten sind entfernt. Links behalten ihre Hover-Markierung.
+
+Für redaktionell wählbare Scroll-Animationen baschte/content-animations ^2.7
+im jeweiligen TYPO3-Projekt installieren und das Site-Set **Genf mit Content
+Animations** (mindbuilding/genf2026-content-animations) statt des einfachen
+Genf-Sets auswählen. Es lädt die Fluid-Styled-Content-Integration und übernimmt
+sie auch für alle Genf-Container. Keine zusätzliche klassische Einbindung von
+Fluid Styled Content oder Genf verwenden, die lib.contentElement zurücksetzt.
+
+Die Erweiterung verwaltet AOS; die alten Genf-AOS-Dateien werden in diesem Set
+nicht zusätzlich geladen. Bei reduzierter Bewegung bleiben Inhalte sichtbar
+und unbewegt. Bestehende Inhalte erhalten nicht automatisch eine Animation.
+Animation, Dauer und Verzögerung werden pro Inhaltselement im Backend gepflegt.
+
 ## Eulen im Megamenü
 
 Die bisherigen grünen Punkte vor den Untermenü-Überschriften werden durch

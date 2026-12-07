@@ -226,7 +226,7 @@ body:has(.frame-owl-hero) .rootline {
     background: #e4ecdc;
     border: 1px solid transparent;
     border-radius: .75rem;
-    transition: transform 180ms ease, border-color 180ms ease;
+    transition: border-color 180ms ease;
 }
 
 .frame-owl-cards .frame-owl-card-walk {
@@ -238,7 +238,6 @@ body:has(.frame-owl-hero) .rootline {
 }
 
 .frame-owl-cards :is(.frame-owl-card-green, .frame-owl-card-walk, .frame-owl-card-family):hover {
-    transform: translateY(-5px);
     border-color: currentColor;
 }
 
@@ -437,8 +436,5 @@ body:has(.frame-owl-hero) .rootline {
 @media (prefers-reduced-motion: reduce) {
     .frame-owl-cards :is(.frame-owl-card-green, .frame-owl-card-walk, .frame-owl-card-family) {
         transition: none;
-    }
-    .frame-owl-cards :is(.frame-owl-card-green, .frame-owl-card-walk, .frame-owl-card-family):hover {
-        transform: none;
     }
 }

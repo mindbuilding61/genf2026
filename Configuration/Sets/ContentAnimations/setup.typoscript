@@ -1,0 +1,10 @@
+# Content Animations supplies and initializes AOS through its AssetCollector.
+page.includeCSS.aos >
+page.includeJSFooterlibs.aos >
+
+# Container definitions copy lib.contentElement. Refresh them after the
+# animation set has supplied its Fluid layout and animation data processor.
+@import 'EXT:genf2026/Configuration/TypoScript/container.typoscript'
+@import 'EXT:genf2026/Configuration/TypoScript/responsive-containers.typoscript'
+
+page.includeCSS.contentAnimationsAccessibility = EXT:genf2026/Resources/Public/Css/content-animations.css

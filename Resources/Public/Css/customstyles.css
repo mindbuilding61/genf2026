@@ -385,54 +385,24 @@ span.news-list-date time{
 
 /* Icons Home*/
 
-#c12  figure:hover img {
-    -webkit-transform: scale(1.2);
-    -moz-transform: scale(1.2);
-    transform: scale(1.2);
-    opacity: 1;
-    filter: alpha(opacity=50);
-}
 #c12 figure img  {
     display: block;
     margin: 0px;
     padding: 34px;
-    -webkit-transition: all 0.9s ease;
-    -moz-transition: all 0.9s ease;
-    transition: all 0.9s ease;
     clip-path: circle(30%);
     max-width: 414px;
-}
-#c13  figure:hover img {
-    -webkit-transform: scale(1.2);
-    -moz-transform: scale(1.2);
-    transform: scale(1.2);
-    opacity: 1;
-    filter: alpha(opacity=50);
 }
 #c13 figure img  {
     display: block;
     margin: 0px;
     padding: 34px;
-    -webkit-transition: all 0.9s ease;
-    -moz-transition: all 0.9s ease;
-    transition: all 0.9s ease;
     clip-path: circle(30%);
     max-width: 414px;
-}
-#c14  figure:hover img {
-    -webkit-transform: scale(1.2);
-    -moz-transform: scale(1.2);
-    transform: scale(1.2);
-    opacity: 1;
-    filter: alpha(opacity=50);
 }
 #c14 figure img  {
     display: block;
     margin: 0px;
     padding: 34px;
-    -webkit-transition: all 0.9s ease;
-    -moz-transition: all 0.9s ease;
-    transition: all 0.9s ease;
     clip-path: circle(30%);
     max-width: 414px;
 }
@@ -1070,54 +1040,24 @@ h5 {
 
         /* Icons Home*/
 
-        #c12  figure:hover img {
-            -webkit-transform: scale(1.2);
-            -moz-transform: scale(1.2);
-            transform: scale(1.2);
-            opacity: 1;
-            filter: alpha(opacity=50);
-        }
         #c12 figure img  {
             display: block;
             margin: 0px;
             padding: 34px;
-            -webkit-transition: all 0.9s ease;
-            -moz-transition: all 0.9s ease;
-            transition: all 0.9s ease;
             clip-path: circle(30%);
             max-width: 414px;
-        }
-        #c13  figure:hover img {
-            -webkit-transform: scale(1.2);
-            -moz-transform: scale(1.2);
-            transform: scale(1.2);
-            opacity: 1;
-            filter: alpha(opacity=50);
         }
         #c13 figure img  {
             display: block;
             margin: 0px;
             padding: 34px;
-            -webkit-transition: all 0.9s ease;
-            -moz-transition: all 0.9s ease;
-            transition: all 0.9s ease;
             clip-path: circle(30%);
             max-width: 414px;
-        }
-        #c14  figure:hover img {
-            -webkit-transform: scale(1.2);
-            -moz-transform: scale(1.2);
-            transform: scale(1.2);
-            opacity: 1;
-            filter: alpha(opacity=50);
         }
         #c14 figure img  {
             display: block;
             margin: 0px;
             padding: 34px;
-            -webkit-transition: all 0.9s ease;
-            -moz-transition: all 0.9s ease;
-            transition: all 0.9s ease;
             clip-path: circle(30%);
             max-width: 414px;
         }
