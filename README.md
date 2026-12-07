@@ -20,8 +20,9 @@ Animation, Dauer und Verzögerung werden pro Inhaltselement im Backend gepflegt.
 
 ## Eulen im Megamenü
 
-Die bisherigen grünen Punkte vor den Untermenü-Überschriften werden durch
-kleine grüne Eulen ersetzt. Das vereinfachte SVG bleibt bei 18 px erkennbar.
+Das allgemeine Genf-Menü verwendet neutrale grüne Punkte. Nur mit dem optionalen
+Site-Set **Visit OWL: Eulen im Menü** (mindbuilding/visit-owl) werden daraus
+kleine grüne Eulen. Das vereinfachte SVG bleibt bei 18 px erkennbar.
 Es wird lokal als dekorativer CSS-Hintergrund geladen; die vorhandene
 Ausblendung für Screenreader bleibt erhalten. Das Symbol wird auch im
 mobilen Menü angezeigt. Die Datei liegt unter Resources/Public/Icons/menu-owl.svg.

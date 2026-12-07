@@ -1,0 +1,8 @@
+/* Optional Visit-OWL branding. The general Genf menu keeps neutral dots. */
+.navbar--megamenu .mega-menu__icon {
+    width: 1.125rem;
+    height: 1.125rem;
+    margin-top: 0.05rem;
+    border-radius: 0;
+    background: transparent url('../Icons/menu-owl.svg') center / contain no-repeat;
+}

@@ -54,12 +54,12 @@
 
 .navbar--megamenu .mega-menu__icon {
     flex: 0 0 auto;
-    width: 1.125rem;
-    height: 1.125rem;
-    margin-top: 0.05rem;
+    width: 0.6rem;
+    height: 0.6rem;
+    margin-top: 0.35rem;
     border: 0;
-    border-radius: 0;
-    background: transparent url('../Icons/menu-owl.svg') center / contain no-repeat;
+    border-radius: 50%;
+    background: #315a46;
 }
 
 .navbar--megamenu .mega-menu__links {
