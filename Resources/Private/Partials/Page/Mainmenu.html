@@ -36,7 +36,7 @@
                         </li>
                     </f:for>
                 </ul>
-                <f:if condition="{languageMenu}">
+                <f:if condition="{settings.sprachauswahl} == 'LanguageMenu' && {languageMenu}">
                             <ul class="languagemenue">
                                 <f:for each="{languageMenu}" as="item">
                                     <li class="{f:if(condition: item.active, then: 'active')} {f:if(condition: item.available, else: 'text-muted')}">

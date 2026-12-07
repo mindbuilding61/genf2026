@@ -369,6 +369,9 @@ settings:
     default: 'Ohne'
     type: string
     category: genf.sprachauswahl
+    enum:
+      Ohne: 'Ohne Sprachauswahl'
+      LanguageMenu: 'Mit Sprachauswahl'
   plugin.genf.suchauswahl.suchauswahl:
     label: 'Suchauswahl'
     default: 'Ohne'
