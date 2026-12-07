@@ -1,0 +1,4 @@
+name: mindbuilding/visit-owl
+label: "Visit OWL: Eulen im Menü"
+dependencies:
+  - mindbuilding/genf2026
