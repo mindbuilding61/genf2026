@@ -24,7 +24,7 @@ ExtensionManagementUtility::addTCAcolumns('tt_content', [
 ]);
 $GLOBALS['TCA']['tt_content']['ctrl']['typeicon_classes']['genf_buttons'] = 'content-link';
 $GLOBALS['TCA']['tt_content']['types']['genf_buttons'] = [
-    'showitem' => '--palette--;;general, --palette--;;headers, tx_genf_buttons, tx_genf_button_alignment, tx_genf_button_gap,
+    'showitem' => '--palette--;;general, header, header_layout, tx_genf_buttons, tx_genf_button_alignment, tx_genf_button_gap,
         --div--;LLL:EXT:core/Resources/Private/Language/Form/locallang_tabs.xlf:appearance,
         --palette--;;frames, --palette--;;appearanceLinks,
         --div--;LLL:EXT:core/Resources/Private/Language/Form/locallang_tabs.xlf:language, --palette--;;language,
