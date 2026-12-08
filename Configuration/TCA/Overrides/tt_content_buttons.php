@@ -4,7 +4,7 @@ defined('TYPO3') or die();
 use TYPO3\CMS\Core\Utility\ExtensionManagementUtility;
 ExtensionManagementUtility::addTcaSelectItemGroup('tt_content', 'CType', 'genf_elements', 'Genf – Inhaltselemente');
 ExtensionManagementUtility::addTcaSelectItem('tt_content', 'CType', [
-    'label' => 'Genf – Buttons', 'value' => 'genf_buttons', 'icon' => 'content-link', 'group' => 'genf_elements',
+    'label' => 'Genf – Buttons', 'value' => 'genf_buttons', 'icon' => 'genf-content-buttons', 'group' => 'genf_elements',
     'description' => 'Ein oder mehrere individuell gestaltbare Buttons',
 ]);
 ExtensionManagementUtility::addTCAcolumns('tt_content', [
@@ -22,7 +22,7 @@ ExtensionManagementUtility::addTCAcolumns('tt_content', [
         'type' => 'number', 'default' => 12, 'range' => ['lower'=>0,'upper'=>100],
     ]],
 ]);
-$GLOBALS['TCA']['tt_content']['ctrl']['typeicon_classes']['genf_buttons'] = 'content-link';
+$GLOBALS['TCA']['tt_content']['ctrl']['typeicon_classes']['genf_buttons'] = 'genf-content-buttons';
 $GLOBALS['TCA']['tt_content']['types']['genf_buttons'] = [
     'showitem' => '--palette--;;general, header, header_layout, tx_genf_buttons, tx_genf_button_alignment, tx_genf_button_gap,
         --div--;LLL:EXT:core/Resources/Private/Language/Form/locallang_tabs.xlf:appearance,
