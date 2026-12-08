@@ -1,0 +1,16 @@
+tt_content.genf_buttons < lib.contentElement
+tt_content.genf_buttons {
+    templateName = Buttons
+    templateRootPaths.220 = EXT:genf2026/Resources/Private/Templates/Buttons/
+    dataProcessing.220 = Mindbuilding\Genf\DataProcessing\ButtonsProcessor
+    dataProcessing.220 {
+        table = tx_genf_button
+        pidInList = this
+        where.data = field:uid
+        where.intval = 1
+        where.wrap = parentid=|
+        orderBy = sorting
+        as = buttons
+    }
+}
+page.includeCSS.genfButtons = EXT:genf2026/Resources/Public/Css/buttons.css

@@ -1,0 +1,10 @@
+<f:layout name="Default" />
+<f:section name="Main">
+    <div class="genf-buttons genf-buttons--{buttonAlignment}" style="--genf-gap:{buttonGap}px">
+        <f:for each="{buttons}" as="button">
+            <f:if condition="{button.data.link}">
+                <f:link.typolink parameter="{button.data.link}" class="genf-button" additionalAttributes="{style: button.style}">{button.data.label}<f:if condition="{button.symbol}"><span aria-hidden="true">{button.symbol}</span></f:if></f:link.typolink>
+            </f:if>
+        </f:for>
+    </div>
+</f:section>

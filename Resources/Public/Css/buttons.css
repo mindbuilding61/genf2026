@@ -1,0 +1,8 @@
+.genf-buttons { display:flex; flex-wrap:wrap; gap:var(--genf-gap,12px); align-items:center; }
+.genf-buttons--start { justify-content:flex-start; }
+.genf-buttons--center { justify-content:center; }
+.genf-buttons--end { justify-content:flex-end; }
+.genf-buttons .genf-button { display:inline-flex; align-items:center; justify-content:center; text-align:center; box-sizing:border-box; max-width:100%; overflow-wrap:anywhere; min-height:24px; background:var(--genf-background,#164e83); color:var(--genf-foreground,#fff); padding:var(--genf-padding-y,12px) var(--genf-padding-x,24px); border:var(--genf-border-width,0px) solid var(--genf-border-color,#164e83); border-radius:var(--genf-radius,6px); font-size:var(--genf-font-size,16px); font-weight:var(--genf-font-weight,600); text-decoration:none; transition:background-color .2s,color .2s; }
+.genf-buttons .genf-button:hover,.genf-buttons .genf-button:focus-visible { background:var(--genf-hover-background,#10395f); color:var(--genf-hover-foreground,#fff); text-decoration:none; }
+.genf-buttons .genf-button:focus-visible { outline:2px solid currentColor; outline-offset:3px; }
+@media(prefers-reduced-motion:reduce){.genf-buttons .genf-button{transition:none}}
