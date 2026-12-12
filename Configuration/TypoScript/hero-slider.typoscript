@@ -1,0 +1,24 @@
+tt_content.genf_hero_slider =< lib.contentElement
+tt_content.genf_hero_slider {
+    templateName = HeroSlider
+    templateRootPaths.200 = EXT:genf2026/Resources/Private/Templates/Content/
+    dataProcessing {
+        10 = TYPO3\CMS\Frontend\DataProcessing\DatabaseQueryProcessor
+        10 {
+            table = tx_genf_hero_slide
+            pidInList.field = pid
+            where = parentid=###parent###
+            markers.parent.field = uid
+            orderBy = sorting
+            as = slides
+            dataProcessing {
+                10 = TYPO3\CMS\Frontend\DataProcessing\FilesProcessor
+                10.references.fieldName = image
+                10.as = images
+                20 = TYPO3\CMS\Frontend\DataProcessing\FilesProcessor
+                20.references.fieldName = mobile_image
+                20.as = mobileImages
+            }
+        }
+    }
+}
