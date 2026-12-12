@@ -1,0 +1,26 @@
+<f:asset.css identifier="genf-hero-slider" href="EXT:genf2026/Resources/Public/Css/hero-slider.css" />
+<f:asset.script identifier="genf-hero-slider" src="EXT:genf2026/Resources/Public/JavaScript/hero-slider.js" defer="true" />
+<f:if condition="{slides}">
+<section class="genf-hero" data-genf-hero aria-label="Highlights">
+    <f:for each="{slides}" as="slide" iteration="iterator">
+        <article class="genf-hero__slide genf-hero--{slide.data.alignment} genf-hero--{slide.data.text_color} genf-hero--overlay-{slide.data.overlay} genf-hero--image-{slide.data.image_position}" data-hero-slide>
+            <f:if condition="{slide.images.0}">
+                <picture class="genf-hero__picture">
+                    <f:if condition="{slide.mobileImages.0}"><source media="(max-width: 767px)" srcset="{f:uri.image(image: slide.mobileImages.0, maxWidth: 1000)}" /></f:if>
+                    <f:image image="{slide.images.0}" maxWidth="2400" alt="" />
+                </picture>
+            </f:if>
+            <div class="genf-hero__content">
+                <f:if condition="{slide.data.eyebrow}"><p class="genf-hero__eyebrow">{slide.data.eyebrow}</p></f:if>
+                <f:if condition="{slide.data.headline}"><h2 class="genf-hero__headline">{slide.data.headline}</h2></f:if>
+                <f:if condition="{slide.data.description}"><p class="genf-hero__description">{slide.data.description}</p></f:if>
+                <div class="genf-hero__buttons">
+                    <f:if condition="{slide.data.button1_text} && {slide.data.button1_link}"><f:link.typolink parameter="{slide.data.button1_link}" class="genf-hero__button genf-hero__button--primary">{slide.data.button1_text} <span aria-hidden="true">→</span></f:link.typolink></f:if>
+                    <f:if condition="{slide.data.button2_text} && {slide.data.button2_link}"><f:link.typolink parameter="{slide.data.button2_link}" class="genf-hero__button genf-hero__button--secondary">{slide.data.button2_text}</f:link.typolink></f:if>
+                </div>
+            </div>
+        </article>
+    </f:for>
+    <div class="genf-hero__controls" hidden><button type="button" data-hero-prev aria-label="Vorheriger Slide">‹</button><span data-hero-status aria-live="polite"></span><button type="button" data-hero-next aria-label="Nächster Slide">›</button></div>
+</section>
+</f:if>
