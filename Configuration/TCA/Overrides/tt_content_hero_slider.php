@@ -25,4 +25,4 @@ $GLOBALS['TCA']['tt_content']['types']['genf_hero_slider'] = [
     'showitem' => '--div--;Allgemein,--palette--;;general,header;Interner Titel,tx_genf_hero_slides,--div--;Zugriff,--palette--;;hidden,--palette--;;access',
 ];
 
-ExtensionManagementUtility::allowTableOnStandardPages('tx_genf_hero_slide');
+$GLOBALS['TCA']['tx_genf_hero_slide']['ctrl']['security']['ignorePageTypeRestriction'] = true;
