@@ -321,3 +321,5 @@ page.headerData.220 = USER
 page.headerData.220 {
     userFunc = Mindbuilding\Genf\User\SiteCssVariablesUserFunc->render
 }
+
+@import 'EXT:genf2026/Configuration/TypoScript/hero-slider.typoscript'
